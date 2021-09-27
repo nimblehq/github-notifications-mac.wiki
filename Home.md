@@ -1,9 +1,9 @@
 Github Notifications for macOS is a macOS application to manage Github Notifications to be more personalized.
 
-### Getting Started
+## Getting Started
 Xcode and gem are required.
 
-### Installation
+## Installation
 Clone the repository
 ```
 git clone git@github.com:nimblehq/github-notifications-mac.git
