@@ -19,7 +19,7 @@ Unzip the `GithubNotifications.app.zip` file and this message will show up when 
 Then the application can be started on any machine.
 
 <p align="center">
-    <img src="https://user-images.githubusercontent.com/45258998/135805354-b1ad69d9-a9cd-49ea-8630-86e8ccc5cf72.png">
+    <img width="60%" src="https://user-images.githubusercontent.com/45258998/135805354-b1ad69d9-a9cd-49ea-8630-86e8ccc5cf72.png">
 </p>
 
 All release versions can also be downloaded from the repository's [releases](https://github.com/nimblehq/github-notifications-mac/releases).
