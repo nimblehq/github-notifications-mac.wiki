@@ -1,5 +1,5 @@
 ## Table of Contents
-- [What is Github Notification for macOS Application?](https://github.com/nimblehq/github-notifications-mac/wiki)
+- [What is Github Notifications for macOS Application?](https://github.com/nimblehq/github-notifications-mac/wiki)
 
 ## Code Features
 - [Log in with Github Personal Access Token](https://github.com/nimblehq/github-notifications-mac/wiki/Log-in-with-Github-Personal-Access-Token)
