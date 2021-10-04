@@ -9,7 +9,7 @@
 - [Clone The Repository](https://github.com/nimblehq/github-notifications-mac/wiki/Clone-The-Repository)
 - [Download Notarized Application From Release](https://github.com/nimblehq/github-notifications-mac/wiki/Download-Notarized-Application)
 ## How it works
-- [Polling Notifications](https://github.com/nimblehq/github-notifications-mac/wiki/Polling-API)
+- [Polling API](https://github.com/nimblehq/github-notifications-mac/wiki/Polling-API)
 - [Local Notifications](https://github.com/nimblehq/github-notifications-mac/wiki/Local-Notifications)
 ## Project Configurations
 - [Project Structure](https://github.com/nimblehq/github-notifications-mac/wiki/Project-Structure)
