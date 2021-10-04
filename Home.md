@@ -1,4 +1,4 @@
-## What is Github Notification Application?
+## What is Github Notifications Application?
 Github Notifications is a macOS application to manage Github Notifications to be more personalized. Receive notifications on your Mac when there are new updates on subscribed repositories.
 
 <p align="center">
