@@ -4,4 +4,6 @@ A capability grants the application access to an app service provided by Apple. 
 
 Keychain Sharing enables apps to share keychain items with each other by adding the apps to an access group. This allows the application to read and write data from Keychain.
 
-![Screen Shot 2021-10-01 at 5 38 41 PM](https://user-images.githubusercontent.com/45258998/135805343-d5025b2b-9e06-41ca-8ff2-3d335c045bfc.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/45258998/135805343-d5025b2b-9e06-41ca-8ff2-3d335c045bfc.png">
+</p>
